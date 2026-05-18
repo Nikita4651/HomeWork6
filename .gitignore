@@ -7,3 +7,6 @@ out/
 
 # Игнорировать все .iml-файлы (файлы проекта IntelliJ IDEA)
 *.iml
+
+# Игнорировать все .target-файлы (файлы проекта IntelliJ IDEA)
+target/
